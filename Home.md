@@ -3,10 +3,10 @@ A regular expression, often abbreviated as "regex" or "regexp," is a sequence of
 In essence, regular expressions provide a flexible way to search for, find, and manipulate text based on certain patterns or rules. They can be simple or complex, depending on the requirements of the pattern you're trying to match.
 
 ## Uses of Regular Expression:
-1.Validate input data (such as email addresses, phone numbers, or passwords) by checking if they match a specific pattern.
-2.Search for specific patterns within a larger body of text.
-3.Replace text that matches a pattern with another string.
-4.Extract specific information from text based on a pattern.
+* Validate input data (such as email addresses, phone numbers, or passwords) by checking if they match a specific pattern.
+* Search for specific patterns within a larger body of text.
+* Replace text that matches a pattern with another string.
+* Extract specific information from text based on a pattern.
 
 ## 10 Examples of Regular Expression:
 
